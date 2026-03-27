@@ -229,15 +229,16 @@ const LandingPage = () => {
       </section>
 
       {/* Affinity Buildtech Section */}
-      {/* TO REPLACE: Add logo URL and 3 carousel image URLs */}
       <section className="group-section">
         <div className="container">
           <div className="group-visual-layout">
             <div className="group-info">
               <div className="group-logo-container">
-                <div className="logo-placeholder">
-                  <span className="placeholder-text">Affinity Buildtech Logo</span>
-                </div>
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/clfv2otu_Affinity%20Buildtech.png" 
+                  alt="Affinity Buildtech" 
+                  className="group-logo"
+                />
               </div>
               <div className="group-header">
                 <h2 className="group-title">Affinity Buildtech</h2>
@@ -281,18 +282,39 @@ const LandingPage = () => {
               <Carousel className="project-carousel">
                 <CarouselContent>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 1</span>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/n9aa8z1z_Belgravia.jpg" 
+                        alt="Affinity Belgravia"
+                        className="carousel-image"
+                      />
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 2</span>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/ugok45aa_Affinity-Greens.jpg" 
+                        alt="Affinity Greens"
+                        className="carousel-image"
+                      />
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 3</span>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/ugo2499e_The-Eminence.jpg" 
+                        alt="The Eminence"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/0h2zmpzq_Eminence-Plaza.jpg" 
+                        alt="Eminence Plaza"
+                        className="carousel-image"
+                      />
                     </div>
                   </CarouselItem>
                 </CarouselContent>
