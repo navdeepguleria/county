@@ -164,20 +164,17 @@
 .group-carousel {
   width: 100%;
   position: relative;
-  height: 100%;
   display: flex;
   align-items: stretch;
 }
 
 .project-carousel {
   width: 100%;
-  height: 100%;
 }
 
 .carousel-image-wrapper {
   width: 100%;
-  height: 100%;
-  min-height: 500px;
+  aspect-ratio: 4/3;
   border-radius: 4px;
   overflow: hidden;
   position: relative;
