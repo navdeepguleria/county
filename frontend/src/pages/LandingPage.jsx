@@ -261,9 +261,6 @@ const LandingPage = () => {
                 <p>
                   Affinity Buildtech envisions developing environment-friendly spaces that strike a balance between country life and city life, giving way to sustainable, green, and luxury living which is affordable by all. The mission is to provide homes that not only offer a high standard of living but also incorporate a feeling of belongingness through healthy community living.
                 </p>
-                <p className="group-philosophy">
-                  With a proven track record of timely delivered, debt-free projects, Affinity Buildtech has built trust through transparency, loyalty, discipline, and unwavering hard work.
-                </p>
               </div>
             </div>
             <div className="group-carousel">
