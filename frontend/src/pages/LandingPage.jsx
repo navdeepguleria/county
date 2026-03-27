@@ -82,27 +82,6 @@ const LandingPage = () => {
                   The deep-rooted values derived from diversified interests position Rattha Group strongly on the global market podium, creating ultimate value and excellent returns across the business cycle.
                 </p>
               </div>
-              <div className="projects-showcase">
-                <h3 className="projects-title">Notable Projects</h3>
-                <div className="projects-grid">
-                  <div className="project-card">
-                    <span className="project-name">Prestige Bella Vista</span>
-                    <span className="project-location">Porur, Chennai</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">IT SEZ Chennai</span>
-                    <span className="project-location">Chennai</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Residential Developments</span>
-                    <span className="project-location">Multiple Locations</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Business Centres</span>
-                    <span className="project-location">Pan India</span>
-                  </div>
-                </div>
-              </div>
             </div>
             <div className="group-carousel">
               <Carousel className="project-carousel">
@@ -139,6 +118,27 @@ const LandingPage = () => {
                 <CarouselNext />
               </Carousel>
             </div>
+            <div className="projects-showcase">
+              <h3 className="projects-title">Notable Projects</h3>
+              <div className="projects-grid">
+                <div className="project-card">
+                  <span className="project-name">Prestige Bella Vista</span>
+                  <span className="project-location">Porur, Chennai</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">IT SEZ Chennai</span>
+                  <span className="project-location">Chennai</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Residential Developments</span>
+                  <span className="project-location">Multiple Locations</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Business Centres</span>
+                  <span className="project-location">Pan India</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -166,31 +166,6 @@ const LandingPage = () => {
                 <p className="group-philosophy">
                   The facilitation service of HLP Group has been radically improving standards by creating state-of-the-art realty and infrastructure projects.
                 </p>
-              </div>
-              <div className="projects-showcase">
-                <h3 className="projects-title">Signature Developments</h3>
-                <div className="projects-grid">
-                  <div className="project-card">
-                    <span className="project-name">HLP Galleria</span>
-                    <span className="project-location">Sector-62, Mohali</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">HLP Social Square</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Bella Homes I & II</span>
-                    <span className="project-location">Sector-5, Derabassi</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Aero Arcade</span>
-                    <span className="project-location">Aerocity, Mohali</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Urban Vatika</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                </div>
               </div>
             </div>
             <div className="group-carousel">
@@ -237,6 +212,31 @@ const LandingPage = () => {
                 <CarouselNext />
               </Carousel>
             </div>
+            <div className="projects-showcase">
+              <h3 className="projects-title">Signature Developments</h3>
+              <div className="projects-grid">
+                <div className="project-card">
+                  <span className="project-name">HLP Galleria</span>
+                  <span className="project-location">Sector-62, Mohali</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">HLP Social Square</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Bella Homes I & II</span>
+                  <span className="project-location">Sector-5, Derabassi</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Aero Arcade</span>
+                  <span className="project-location">Aerocity, Mohali</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Urban Vatika</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -264,31 +264,6 @@ const LandingPage = () => {
                 <p className="group-philosophy">
                   With a proven track record of timely delivered, debt-free projects, Affinity Buildtech has built trust through transparency, loyalty, discipline, and unwavering hard work.
                 </p>
-              </div>
-              <div className="projects-showcase">
-                <h3 className="projects-title">Award-Winning Projects</h3>
-                <div className="projects-grid">
-                  <div className="project-card">
-                    <span className="project-name">Affinity Belgravia</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Affinity Greens</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">The Eminence</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Eminence Plaza</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                  <div className="project-card">
-                    <span className="project-name">Venezia Floors</span>
-                    <span className="project-location">Zirakpur</span>
-                  </div>
-                </div>
               </div>
             </div>
             <div className="group-carousel">
@@ -334,6 +309,31 @@ const LandingPage = () => {
                 <CarouselPrevious />
                 <CarouselNext />
               </Carousel>
+            </div>
+            <div className="projects-showcase">
+              <h3 className="projects-title">Award-Winning Projects</h3>
+              <div className="projects-grid">
+                <div className="project-card">
+                  <span className="project-name">Affinity Belgravia</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Affinity Greens</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">The Eminence</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Eminence Plaza</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+                <div className="project-card">
+                  <span className="project-name">Venezia Floors</span>
+                  <span className="project-location">Zirakpur</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
