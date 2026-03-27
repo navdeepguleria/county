@@ -59,15 +59,16 @@ const LandingPage = () => {
       </section>
 
       {/* Rattha Group Section */}
-      {/* TO REPLACE: Add logo URL and 3 carousel image URLs */}
       <section className="group-section">
         <div className="container">
           <div className="group-visual-layout">
             <div className="group-info">
               <div className="group-logo-container">
-                <div className="logo-placeholder">
-                  <span className="placeholder-text">Rattha Group Logo</span>
-                </div>
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/m4mrom7d_Rattha-logo.png" 
+                  alt="Rattha Group" 
+                  className="group-logo"
+                />
               </div>
               <div className="group-header">
                 <h2 className="group-title">Rattha Group</h2>
@@ -107,18 +108,30 @@ const LandingPage = () => {
               <Carousel className="project-carousel">
                 <CarouselContent>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 1</span>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/tbr7fsih_1.png" 
+                        alt="Modern Villa Development"
+                        className="carousel-image"
+                      />
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 2</span>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/87m48ywc_2.png" 
+                        alt="Contemporary Apartments"
+                        className="carousel-image"
+                      />
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 3</span>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/rq50lret_3.png" 
+                        alt="Premium Residential Complex"
+                        className="carousel-image"
+                      />
                     </div>
                   </CarouselItem>
                 </CarouselContent>
