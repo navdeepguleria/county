@@ -9,52 +9,64 @@ Create a landing page for a Real Estate consortium (Affinity Buildtech, HLP Grou
 - **Contact Info:** Dummy data for design
 - **Call-to-Action:** Contact form for lead capture
 - **Additional Features:** No "About Township" section, No newsletter
+- **Visual Enhancements:** Logos + Image carousels for each group section
 
 ## Core Requirements (Static)
 1. Hero section with premium township stock image
 2. Three group sections (Rattha Group, HLP Group, Affinity Buildtech)
 3. Each group section includes:
+   - Company logo
    - Company overview
    - Tagline
    - Philosophy
-   - Project showcase (minimalist)
+   - Project showcase with image carousel
 4. Contact form for lead capture
 5. Footer with contact information
 
 ## Architecture
 - **Frontend:** React with modern minimalist design
 - **Styling:** Custom CSS with premium color palette
-- **Components:** Shadcn UI components (Button, Input, Textarea)
+- **Components:** Shadcn UI components (Button, Input, Textarea, Carousel)
+- **Carousel:** Embla Carousel with navigation controls
 - **Toast Notifications:** Sonner library
-- **Images:** Premium stock images from Pexels/Unsplash
+- **Images:** Premium stock images from Pexels/Unsplash + Company logos
 
 ## What's Been Implemented (Dec 24, 2025)
 
 ### ✅ Frontend (Complete - Frontend Only)
 1. **Landing Page Component** (`/app/frontend/src/pages/LandingPage.jsx`)
    - Hero section with aerial township image
-   - Rattha Group section with company info and projects
-   - HLP Group section with company info and projects
-   - Affinity Buildtech section with company info and projects
+   - Rattha Group section with logo and 3-image carousel
+   - HLP Group section with 3-image carousel (reverse layout)
+   - Affinity Buildtech section with logo and 3-image carousel
    - Contact form with validation
    - Professional footer
 
 2. **Styling** (`/app/frontend/src/styles/landing.css`)
    - Modern minimalist design system
    - Premium color palette (#141416, #C9A96E, whites)
-   - Responsive layout
+   - Two-column grid layout for group sections
+   - Responsive carousel styling
    - Smooth animations and transitions
-   - Hover effects on interactive elements
+   - Hover effects on interactive elements and carousels
 
-3. **Features Working:**
+3. **Visual Assets:**
+   - Company logos from respective websites
+   - 9 high-quality stock images for carousels
+   - Premium hero section image
+   - Navigation arrows for carousels
+
+4. **Features Working:**
+   - Image carousels with prev/next navigation (FRONTEND ONLY)
    - Form submission with toast notification (MOCKED - frontend only)
    - Form field validation
-   - Responsive design
+   - Responsive design (desktop, tablet, mobile)
    - Smooth scrolling
    - Project tag hover effects
+   - Carousel image zoom on hover
 
 ## Current Status
-**Phase 1 Complete:** Frontend-only landing page with modern minimalist design
+**Phase 1 Complete:** Frontend-only landing page with modern minimalist design, logos, and interactive carousels
 
 ## Prioritized Backlog
 
@@ -65,11 +77,11 @@ Create a landing page for a Real Estate consortium (Affinity Buildtech, HLP Grou
 - Form data persistence
 
 ### P1 Features (Enhancement)
-- Image gallery for each group
-- Testimonials section
+- Autoplay for carousels
 - Virtual tour or video integration
 - SEO optimization
 - Analytics tracking
+- Social media integration
 
 ### P2 Features (Future)
 - Multi-language support
@@ -77,6 +89,7 @@ Create a landing page for a Real Estate consortium (Affinity Buildtech, HLP Grou
 - Project location map
 - Download brochure functionality
 - Newsletter subscription
+- Testimonials section
 
 ## Next Tasks
 1. Backend development for contact form

@@ -4,6 +4,13 @@ import { Button } from '../components/ui/button';
 import { Input } from '../components/ui/input';
 import { Textarea } from '../components/ui/textarea';
 import { toast } from '../components/ui/sonner';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from '../components/ui/carousel';
 
 const LandingPage = () => {
   const [formData, setFormData] = useState({
@@ -54,27 +61,71 @@ const LandingPage = () => {
       {/* Rattha Group Section */}
       <section className="group-section">
         <div className="container">
-          <div className="group-content">
-            <div className="group-header">
-              <h2 className="group-title">Rattha Group</h2>
-              <p className="group-tagline">Vision on Wings</p>
-            </div>
-            <div className="group-description">
-              <p>
-                Established in 1992 and based in Chennai, India, Rattha Group has grown into a diversified conglomerate with presence across Clothing, Hospitality, Healthcare, Infrastructure & Housing Development, and Co-Work Spaces. With a footprint in 15 countries and partnerships with 10 global service partners, the group employs around 6,000 professionals worldwide.
-              </p>
-              <p className="group-philosophy">
-                The deep-rooted values derived from diversified interests position Rattha Group strongly on the global market podium, creating ultimate value and excellent returns across the business cycle.
-              </p>
-            </div>
-            <div className="projects-showcase">
-              <h3 className="projects-title">Notable Projects</h3>
-              <div className="projects-list">
-                <div className="project-tag">Prestige Bella Vista, Porur - Chennai</div>
-                <div className="project-tag">IT SEZ Chennai</div>
-                <div className="project-tag">Residential Developments</div>
-                <div className="project-tag">Business Centres</div>
+          <div className="group-visual-layout">
+            <div className="group-info">
+              <div className="group-logo-container">
+                <img 
+                  src="https://rattha.com/images/Rattha-logo.png" 
+                  alt="Rattha Group" 
+                  className="group-logo"
+                />
               </div>
+              <div className="group-header">
+                <h2 className="group-title">Rattha Group</h2>
+                <p className="group-tagline">Vision on Wings</p>
+              </div>
+              <div className="group-description">
+                <p>
+                  Established in 1992 and based in Chennai, India, Rattha Group has grown into a diversified conglomerate with presence across Clothing, Hospitality, Healthcare, Infrastructure & Housing Development, and Co-Work Spaces. With a footprint in 15 countries and partnerships with 10 global service partners, the group employs around 6,000 professionals worldwide.
+                </p>
+                <p className="group-philosophy">
+                  The deep-rooted values derived from diversified interests position Rattha Group strongly on the global market podium, creating ultimate value and excellent returns across the business cycle.
+                </p>
+              </div>
+              <div className="projects-showcase">
+                <h3 className="projects-title">Notable Projects</h3>
+                <div className="projects-list">
+                  <div className="project-tag">Prestige Bella Vista, Porur - Chennai</div>
+                  <div className="project-tag">IT SEZ Chennai</div>
+                  <div className="project-tag">Residential Developments</div>
+                  <div className="project-tag">Business Centres</div>
+                </div>
+              </div>
+            </div>
+            <div className="group-carousel">
+              <Carousel className="project-carousel">
+                <CarouselContent>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://images.unsplash.com/photo-1580041065738-e72023775cdc" 
+                        alt="Luxury Residential Complex"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://images.unsplash.com/photo-1561321698-40ae82a47b9e" 
+                        alt="Modern High-Rise Buildings"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://images.unsplash.com/photo-1615406020658-6c4b805f1f30" 
+                        alt="Commercial Development"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                </CarouselContent>
+                <CarouselPrevious />
+                <CarouselNext />
+              </Carousel>
             </div>
           </div>
         </div>
@@ -113,28 +164,72 @@ const LandingPage = () => {
       {/* Affinity Buildtech Section */}
       <section className="group-section">
         <div className="container">
-          <div className="group-content">
-            <div className="group-header">
-              <h2 className="group-title">Affinity Buildtech</h2>
-              <p className="group-tagline">Commitment. Honesty. Transparency.</p>
-            </div>
-            <div className="group-description">
-              <p>
-                Affinity Buildtech envisions developing environment-friendly spaces that strike a balance between country life and city life, giving way to sustainable, green, and luxury living which is affordable by all. The mission is to provide homes that not only offer a high standard of living but also incorporate a feeling of belongingness through healthy community living.
-              </p>
-              <p className="group-philosophy">
-                With a proven track record of timely delivered, debt-free projects, Affinity Buildtech has built trust through transparency, loyalty, discipline, and unwavering hard work.
-              </p>
-            </div>
-            <div className="projects-showcase">
-              <h3 className="projects-title">Award-Winning Projects</h3>
-              <div className="projects-list">
-                <div className="project-tag">Affinity Belgravia</div>
-                <div className="project-tag">Affinity Greens</div>
-                <div className="project-tag">The Eminence</div>
-                <div className="project-tag">Eminence Plaza</div>
-                <div className="project-tag">Venezia Floors</div>
+          <div className="group-visual-layout">
+            <div className="group-info">
+              <div className="group-logo-container">
+                <img 
+                  src="https://affinitybuildtech.com/wp-content/uploads/2023/03/logo_loader.png" 
+                  alt="Affinity Buildtech" 
+                  className="group-logo"
+                />
               </div>
+              <div className="group-header">
+                <h2 className="group-title">Affinity Buildtech</h2>
+                <p className="group-tagline">Commitment. Honesty. Transparency.</p>
+              </div>
+              <div className="group-description">
+                <p>
+                  Affinity Buildtech envisions developing environment-friendly spaces that strike a balance between country life and city life, giving way to sustainable, green, and luxury living which is affordable by all. The mission is to provide homes that not only offer a high standard of living but also incorporate a feeling of belongingness through healthy community living.
+                </p>
+                <p className="group-philosophy">
+                  With a proven track record of timely delivered, debt-free projects, Affinity Buildtech has built trust through transparency, loyalty, discipline, and unwavering hard work.
+                </p>
+              </div>
+              <div className="projects-showcase">
+                <h3 className="projects-title">Award-Winning Projects</h3>
+                <div className="projects-list">
+                  <div className="project-tag">Affinity Belgravia</div>
+                  <div className="project-tag">Affinity Greens</div>
+                  <div className="project-tag">The Eminence</div>
+                  <div className="project-tag">Eminence Plaza</div>
+                  <div className="project-tag">Venezia Floors</div>
+                </div>
+              </div>
+            </div>
+            <div className="group-carousel">
+              <Carousel className="project-carousel">
+                <CarouselContent>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://images.unsplash.com/photo-1741764014072-68953e93cd48" 
+                        alt="Luxury Interior Design"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://images.unsplash.com/photo-1519662978799-2f05096d3636" 
+                        alt="Architectural Excellence"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://images.pexels.com/photos/36057188/pexels-photo-36057188.jpeg" 
+                        alt="Modern Facade Design"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                </CarouselContent>
+                <CarouselPrevious />
+                <CarouselNext />
+              </Carousel>
             </div>
           </div>
         </div>
