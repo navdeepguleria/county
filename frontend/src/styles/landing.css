@@ -254,8 +254,29 @@
 
 .projects-grid {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 1rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #C9A96E #f5f5f5;
+}
+
+.projects-grid::-webkit-scrollbar {
+  height: 6px;
+}
+
+.projects-grid::-webkit-scrollbar-track {
+  background: #f5f5f5;
+  border-radius: 3px;
+}
+
+.projects-grid::-webkit-scrollbar-thumb {
+  background: #C9A96E;
+  border-radius: 3px;
+}
+
+.projects-grid::-webkit-scrollbar-thumb:hover {
+  background: #B8965D;
 }
 
 .project-card {
@@ -268,7 +289,8 @@
   gap: 0.5rem;
   transition: border-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
   cursor: pointer;
-  flex: 0 1 auto;
+  flex: 0 0 auto;
+  min-width: 180px;
 }
 
 .project-card:hover {
@@ -282,12 +304,14 @@
   color: #141416;
   font-weight: 400;
   letter-spacing: 0.01em;
+  white-space: nowrap;
 }
 
 .project-location {
   font-size: 0.875rem;
   color: #6a6a6a;
   font-weight: 300;
+  white-space: nowrap;
 }
 
 /* Keep old project-tag for backwards compatibility */
