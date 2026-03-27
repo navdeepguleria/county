@@ -59,16 +59,15 @@ const LandingPage = () => {
       </section>
 
       {/* Rattha Group Section */}
+      {/* TO REPLACE: Add logo URL and 3 carousel image URLs */}
       <section className="group-section">
         <div className="container">
           <div className="group-visual-layout">
             <div className="group-info">
               <div className="group-logo-container">
-                <img 
-                  src="https://rattha.com/images/Rattha-logo.png" 
-                  alt="Rattha Group" 
-                  className="group-logo"
-                />
+                <div className="logo-placeholder">
+                  <span className="placeholder-text">Rattha Group Logo</span>
+                </div>
               </div>
               <div className="group-header">
                 <h2 className="group-title">Rattha Group</h2>
@@ -84,11 +83,23 @@ const LandingPage = () => {
               </div>
               <div className="projects-showcase">
                 <h3 className="projects-title">Notable Projects</h3>
-                <div className="projects-list">
-                  <div className="project-tag">Prestige Bella Vista, Porur - Chennai</div>
-                  <div className="project-tag">IT SEZ Chennai</div>
-                  <div className="project-tag">Residential Developments</div>
-                  <div className="project-tag">Business Centres</div>
+                <div className="projects-grid">
+                  <div className="project-card">
+                    <span className="project-name">Prestige Bella Vista</span>
+                    <span className="project-location">Porur, Chennai</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">IT SEZ Chennai</span>
+                    <span className="project-location">Chennai</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Residential Developments</span>
+                    <span className="project-location">Multiple Locations</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Business Centres</span>
+                    <span className="project-location">Pan India</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -96,30 +107,18 @@ const LandingPage = () => {
               <Carousel className="project-carousel">
                 <CarouselContent>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper">
-                      <img 
-                        src="https://images.unsplash.com/photo-1580041065738-e72023775cdc" 
-                        alt="Luxury Residential Complex"
-                        className="carousel-image"
-                      />
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 1</span>
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper">
-                      <img 
-                        src="https://images.unsplash.com/photo-1561321698-40ae82a47b9e" 
-                        alt="Modern High-Rise Buildings"
-                        className="carousel-image"
-                      />
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 2</span>
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper">
-                      <img 
-                        src="https://images.unsplash.com/photo-1615406020658-6c4b805f1f30" 
-                        alt="Commercial Development"
-                        className="carousel-image"
-                      />
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 3</span>
                     </div>
                   </CarouselItem>
                 </CarouselContent>
@@ -186,12 +185,27 @@ const LandingPage = () => {
               </div>
               <div className="projects-showcase">
                 <h3 className="projects-title">Signature Developments</h3>
-                <div className="projects-list">
-                  <div className="project-tag">HLP Galleria, Mohali</div>
-                  <div className="project-tag">HLP Social Square, Zirakpur</div>
-                  <div className="project-tag">Bella Homes I & II, Derabassi</div>
-                  <div className="project-tag">Aero Arcade, Aerocity Mohali</div>
-                  <div className="project-tag">Urban Vatika, Zirakpur</div>
+                <div className="projects-grid">
+                  <div className="project-card">
+                    <span className="project-name">HLP Galleria</span>
+                    <span className="project-location">Sector-62, Mohali</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">HLP Social Square</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Bella Homes I & II</span>
+                    <span className="project-location">Sector-5, Derabassi</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Aero Arcade</span>
+                    <span className="project-location">Aerocity, Mohali</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Urban Vatika</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -200,16 +214,15 @@ const LandingPage = () => {
       </section>
 
       {/* Affinity Buildtech Section */}
+      {/* TO REPLACE: Add logo URL and 3 carousel image URLs */}
       <section className="group-section">
         <div className="container">
           <div className="group-visual-layout">
             <div className="group-info">
               <div className="group-logo-container">
-                <img 
-                  src="https://affinitybuildtech.com/wp-content/uploads/2023/03/logo_loader.png" 
-                  alt="Affinity Buildtech" 
-                  className="group-logo"
-                />
+                <div className="logo-placeholder">
+                  <span className="placeholder-text">Affinity Buildtech Logo</span>
+                </div>
               </div>
               <div className="group-header">
                 <h2 className="group-title">Affinity Buildtech</h2>
@@ -225,12 +238,27 @@ const LandingPage = () => {
               </div>
               <div className="projects-showcase">
                 <h3 className="projects-title">Award-Winning Projects</h3>
-                <div className="projects-list">
-                  <div className="project-tag">Affinity Belgravia</div>
-                  <div className="project-tag">Affinity Greens</div>
-                  <div className="project-tag">The Eminence</div>
-                  <div className="project-tag">Eminence Plaza</div>
-                  <div className="project-tag">Venezia Floors</div>
+                <div className="projects-grid">
+                  <div className="project-card">
+                    <span className="project-name">Affinity Belgravia</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Affinity Greens</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">The Eminence</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Eminence Plaza</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
+                  <div className="project-card">
+                    <span className="project-name">Venezia Floors</span>
+                    <span className="project-location">Zirakpur</span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -238,30 +266,18 @@ const LandingPage = () => {
               <Carousel className="project-carousel">
                 <CarouselContent>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper">
-                      <img 
-                        src="https://images.unsplash.com/photo-1741764014072-68953e93cd48" 
-                        alt="Luxury Interior Design"
-                        className="carousel-image"
-                      />
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 1</span>
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper">
-                      <img 
-                        src="https://images.unsplash.com/photo-1519662978799-2f05096d3636" 
-                        alt="Architectural Excellence"
-                        className="carousel-image"
-                      />
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 2</span>
                     </div>
                   </CarouselItem>
                   <CarouselItem>
-                    <div className="carousel-image-wrapper">
-                      <img 
-                        src="https://images.pexels.com/photos/36057188/pexels-photo-36057188.jpeg" 
-                        alt="Modern Facade Design"
-                        className="carousel-image"
-                      />
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 3</span>
                     </div>
                   </CarouselItem>
                 </CarouselContent>
