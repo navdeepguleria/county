@@ -240,8 +240,6 @@
   margin-top: 3rem;
   grid-column: 1 / -1;
   grid-row: 2;
-  width: calc(100% + 5rem);
-  margin-left: 0;
 }
 
 .projects-title {
