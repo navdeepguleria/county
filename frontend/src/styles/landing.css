@@ -104,12 +104,21 @@
   align-items: center;
 }
 
-.group-visual-layout.reverse {
-  direction: rtl;
+.group-visual-layout .group-info {
+  order: 1;
 }
 
-.group-visual-layout.reverse > * {
-  direction: ltr;
+.group-visual-layout .group-carousel {
+  order: 2;
+}
+
+/* Alternate section: swap visual order on desktop only */
+.group-section.alternate .group-visual-layout .group-info {
+  order: 2;
+}
+
+.group-section.alternate .group-visual-layout .group-carousel {
+  order: 1;
 }
 
 .group-info {
@@ -541,8 +550,13 @@
     gap: 3rem;
   }
   
-  .group-visual-layout.reverse {
-    direction: ltr;
+  /* Reset order for mobile - always Logo → Content → Carousel */
+  .group-visual-layout .group-info {
+    order: 1 !important;
+  }
+  
+  .group-visual-layout .group-carousel {
+    order: 2 !important;
   }
   
   .contact-wrapper {

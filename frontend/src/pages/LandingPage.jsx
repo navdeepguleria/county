@@ -131,45 +131,16 @@ const LandingPage = () => {
       </section>
 
       {/* HLP Group Section */}
-      {/* 
-        TO REPLACE PLACEHOLDERS:
-        1. Logo: Replace the logo-placeholder div with: 
-           <img src="YOUR_LOGO_URL" alt="HLP Group" className="group-logo" />
-        
-        2. Carousel Images: Replace carousel-placeholder divs with:
-           <img src="YOUR_IMAGE_URL" alt="Description" className="carousel-image" />
-      */}
       <section className="group-section alternate">
         <div className="container">
-          <div className="group-visual-layout reverse">
-            <div className="group-carousel">
-              <Carousel className="project-carousel">
-                <CarouselContent>
-                  <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 1</span>
-                    </div>
-                  </CarouselItem>
-                  <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 2</span>
-                    </div>
-                  </CarouselItem>
-                  <CarouselItem>
-                    <div className="carousel-image-wrapper carousel-placeholder">
-                      <span className="carousel-placeholder-text">Project Image 3</span>
-                    </div>
-                  </CarouselItem>
-                </CarouselContent>
-                <CarouselPrevious />
-                <CarouselNext />
-              </Carousel>
-            </div>
+          <div className="group-visual-layout">
             <div className="group-info">
               <div className="group-logo-container">
-                <div className="logo-placeholder">
-                  <span className="placeholder-text">HLP Group Logo</span>
-                </div>
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/dickcaap_HLP%20Logo.png" 
+                  alt="HLP Group" 
+                  className="group-logo"
+                />
               </div>
               <div className="group-header">
                 <h2 className="group-title">HLP Group</h2>
@@ -208,6 +179,50 @@ const LandingPage = () => {
                   </div>
                 </div>
               </div>
+            </div>
+            <div className="group-carousel">
+              <Carousel className="project-carousel">
+                <CarouselContent>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/9rwmi784_Galleria.jpg" 
+                        alt="HLP Galleria"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/o0r9zrif_Social%20Square.jpg" 
+                        alt="HLP Social Square"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/pcemcckp_Bella%20Homes.jpg" 
+                        alt="Bella Homes"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper">
+                      <img 
+                        src="https://customer-assets.emergentagent.com/job_trinity-realty/artifacts/770lygrv_Aeroarcade.jpg" 
+                        alt="Aero Arcade"
+                        className="carousel-image"
+                      />
+                    </div>
+                  </CarouselItem>
+                </CarouselContent>
+                <CarouselPrevious />
+                <CarouselNext />
+              </Carousel>
             </div>
           </div>
         </div>
