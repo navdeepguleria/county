@@ -132,29 +132,67 @@ const LandingPage = () => {
       </section>
 
       {/* HLP Group Section */}
+      {/* 
+        TO REPLACE PLACEHOLDERS:
+        1. Logo: Replace the logo-placeholder div with: 
+           <img src="YOUR_LOGO_URL" alt="HLP Group" className="group-logo" />
+        
+        2. Carousel Images: Replace carousel-placeholder divs with:
+           <img src="YOUR_IMAGE_URL" alt="Description" className="carousel-image" />
+      */}
       <section className="group-section alternate">
         <div className="container">
-          <div className="group-content">
-            <div className="group-header">
-              <h2 className="group-title">HLP Group</h2>
-              <p className="group-tagline">Building a Lifestyle, Not Just Real Estate</p>
+          <div className="group-visual-layout reverse">
+            <div className="group-carousel">
+              <Carousel className="project-carousel">
+                <CarouselContent>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 1</span>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 2</span>
+                    </div>
+                  </CarouselItem>
+                  <CarouselItem>
+                    <div className="carousel-image-wrapper carousel-placeholder">
+                      <span className="carousel-placeholder-text">Project Image 3</span>
+                    </div>
+                  </CarouselItem>
+                </CarouselContent>
+                <CarouselPrevious />
+                <CarouselNext />
+              </Carousel>
             </div>
-            <div className="group-description">
-              <p>
-                Since 1997, Home and Land Planners (HLP) Group has been a leading real estate development company in the region. Excelling as an evolutionary leader in both residential and commercial domains, HLP delivers projects with incredible views, close proximity to important hubs, and mindful designing while creating sufficient space at an unprecedented pace.
-              </p>
-              <p className="group-philosophy">
-                The facilitation service of HLP Group has been radically improving standards by creating state-of-the-art realty and infrastructure projects.
-              </p>
-            </div>
-            <div className="projects-showcase">
-              <h3 className="projects-title">Signature Developments</h3>
-              <div className="projects-list">
-                <div className="project-tag">HLP Galleria, Mohali</div>
-                <div className="project-tag">HLP Social Square, Zirakpur</div>
-                <div className="project-tag">Bella Homes I & II, Derabassi</div>
-                <div className="project-tag">Aero Arcade, Aerocity Mohali</div>
-                <div className="project-tag">Urban Vatika, Zirakpur</div>
+            <div className="group-info">
+              <div className="group-logo-container">
+                <div className="logo-placeholder">
+                  <span className="placeholder-text">HLP Group Logo</span>
+                </div>
+              </div>
+              <div className="group-header">
+                <h2 className="group-title">HLP Group</h2>
+                <p className="group-tagline">Building a Lifestyle, Not Just Real Estate</p>
+              </div>
+              <div className="group-description">
+                <p>
+                  Since 1997, Home and Land Planners (HLP) Group has been a leading real estate development company in the region. Excelling as an evolutionary leader in both residential and commercial domains, HLP delivers projects with incredible views, close proximity to important hubs, and mindful designing while creating sufficient space at an unprecedented pace.
+                </p>
+                <p className="group-philosophy">
+                  The facilitation service of HLP Group has been radically improving standards by creating state-of-the-art realty and infrastructure projects.
+                </p>
+              </div>
+              <div className="projects-showcase">
+                <h3 className="projects-title">Signature Developments</h3>
+                <div className="projects-list">
+                  <div className="project-tag">HLP Galleria, Mohali</div>
+                  <div className="project-tag">HLP Social Square, Zirakpur</div>
+                  <div className="project-tag">Bella Homes I & II, Derabassi</div>
+                  <div className="project-tag">Aero Arcade, Aerocity Mohali</div>
+                  <div className="project-tag">Urban Vatika, Zirakpur</div>
+                </div>
               </div>
             </div>
           </div>

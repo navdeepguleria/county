@@ -128,6 +128,46 @@
   object-fit: contain;
 }
 
+.logo-placeholder {
+  width: 180px;
+  height: 80px;
+  background-color: #f5f5f5;
+  border: 2px dashed #C9A96E;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.logo-placeholder:hover {
+  background-color: #fafafa;
+  border-color: #B8965D;
+}
+
+.placeholder-text {
+  font-size: 0.875rem;
+  color: #C9A96E;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.carousel-placeholder {
+  background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed #C9A96E;
+}
+
+.carousel-placeholder-text {
+  font-size: 1.125rem;
+  color: #C9A96E;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
 .group-carousel {
   width: 100%;
   position: relative;
