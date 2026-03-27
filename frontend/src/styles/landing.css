@@ -101,24 +101,7 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 5rem;
-  align-items: center;
-}
-
-.group-visual-layout .group-info {
-  order: 1;
-}
-
-.group-visual-layout .group-carousel {
-  order: 2;
-}
-
-/* Alternate section: swap visual order on desktop only */
-.group-section.alternate .group-visual-layout .group-info {
-  order: 2;
-}
-
-.group-section.alternate .group-visual-layout .group-carousel {
-  order: 1;
+  align-items: start;
 }
 
 .group-info {
@@ -180,15 +163,20 @@
 .group-carousel {
   width: 100%;
   position: relative;
+  height: 100%;
+  display: flex;
+  align-items: stretch;
 }
 
 .project-carousel {
   width: 100%;
+  height: 100%;
 }
 
 .carousel-image-wrapper {
   width: 100%;
-  height: 450px;
+  height: 100%;
+  min-height: 500px;
   border-radius: 4px;
   overflow: hidden;
   position: relative;
@@ -249,6 +237,7 @@
 
 .projects-showcase {
   margin-top: 2rem;
+  grid-column: 1 / -1;
 }
 
 .projects-title {
@@ -260,13 +249,20 @@
 }
 
 .projects-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  display: flex;
+  flex-wrap: nowrap;
   gap: 1rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.projects-grid::-webkit-scrollbar {
+  display: none;
 }
 
 .project-card {
-  padding: 1.5rem 1.25rem;
+  padding: 1.25rem 1.5rem;
   background-color: #ffffff;
   border: 1px solid #e0e0e0;
   border-radius: 4px;
@@ -275,6 +271,7 @@
   gap: 0.5rem;
   transition: border-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
   cursor: pointer;
+  flex: 0 1 auto;
 }
 
 .project-card:hover {
@@ -288,12 +285,14 @@
   color: #141416;
   font-weight: 400;
   letter-spacing: 0.01em;
+  white-space: nowrap;
 }
 
 .project-location {
   font-size: 0.875rem;
   color: #6a6a6a;
   font-weight: 300;
+  white-space: nowrap;
 }
 
 /* Keep old project-tag for backwards compatibility */
@@ -550,15 +549,6 @@
     gap: 3rem;
   }
   
-  /* Reset order for mobile - always Logo → Content → Carousel */
-  .group-visual-layout .group-info {
-    order: 1 !important;
-  }
-  
-  .group-visual-layout .group-carousel {
-    order: 2 !important;
-  }
-  
   .contact-wrapper {
     grid-template-columns: 1fr;
     gap: 4rem;
@@ -570,7 +560,11 @@
   }
   
   .carousel-image-wrapper {
-    height: 400px;
+    min-height: 400px;
+  }
+  
+  .projects-grid {
+    flex-wrap: wrap;
   }
 }
 
@@ -589,15 +583,21 @@
   }
   
   .projects-grid {
-    grid-template-columns: 1fr;
+    flex-direction: column;
   }
   
   .project-card {
     padding: 1.25rem 1rem;
+    flex: 1 1 100%;
+  }
+  
+  .project-name,
+  .project-location {
+    white-space: normal;
   }
   
   .carousel-image-wrapper {
-    height: 350px;
+    min-height: 350px;
   }
   
   .group-logo {
